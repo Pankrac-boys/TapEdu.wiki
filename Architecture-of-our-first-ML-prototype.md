@@ -9,6 +9,8 @@ Model consists of three layers, flatten, dense and dense.
 #TODO
 ## Testing and training environment
 Because of our low end hardware, it is advised to test and train our model in Google Colab or similar platforms.
+## Deployment
+Trained and tested models will be shipped with our application. Details will be added after succesfull tests.
 # Diagram
 ![](https://media.discordapp.net/attachments/834544068750737431/922174254261358643/Diagram.png?width=720&height=540)
 # Work to be done
