@@ -1,0 +1,2 @@
+## Objective
+We need effective interface to test our ML model. We need interface that will accept object of [PIL.Image](https://pillow.readthedocs.io/en/stable/reference/Image.html) module as argument and put it in coresponding category. It also should plot graph with our losses, accuracy etc. That way, we will be able to react to model`s poor performance and improve it by architecture changes. It would be also nice if we managed to collect some testing data from our notebooks or by simply drawing them inside of MS Paint.
